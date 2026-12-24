@@ -61,6 +61,7 @@ func toZapLevel(l Level) zapcore.Level {
 }
 
 func toZapFields(fields []Field) []zap.Field {
+	fields = RedactFields(fields)
 	zf := make([]zap.Field, len(fields))
 	for i, f := range fields {
 		zf[i] = zap.Any(f.Key, f.Value)

@@ -12,6 +12,9 @@ on:
       COSIGN_PRIVATE_KEY:
         required: false
 
+permissions:
+  contents: read
+
 jobs:
   sbom:
     runs-on: ubuntu-latest

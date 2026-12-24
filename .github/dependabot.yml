@@ -9,8 +9,12 @@ updates:
         patterns:
           - "*"
 
-  # go.work monorepo: avoid /backend root (no go.mod). Skip modules that replace
-  # testkit/database/storage/mq — Dependabot cannot resolve those local graphs.
+  # go.work monorepo: avoid /backend root (no go.mod). The modules
+  # /backend/database, /backend/mq, /backend/storage and /backend/testkit are
+  # intentionally excluded: they replace each other through local test-only
+  # replace directives that form a cycle Dependabot cannot resolve.
+  # /backend/middleware only replaces sibling modules that have no further
+  # local replaces, so it is safe to include.
   - package-ecosystem: gomod
     directories:
       - /backend/ad
@@ -37,6 +41,7 @@ updates:
       - /backend/llm
       - /backend/loadshed
       - /backend/messaging
+      - /backend/middleware
       - /backend/notification
       - /backend/observability
       - /backend/payment
@@ -73,3 +78,12 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: npm
+    directory: /templates/e2e-playwright
+    schedule:
+      interval: weekly
+    groups:
+      e2e-playwright:
+        patterns:
+          - "*"

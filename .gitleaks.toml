@@ -1,0 +1,19 @@
+# Gitleaks configuration for voxera-kit.
+# Extends the default rule set. Allowlist entries below only cover known
+# benign placeholders / test fixtures; do not add real credentials here.
+title = "voxera-kit"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Benign fixtures and generated files"
+paths = [
+  '''(^|/)pnpm-lock\.yaml$''',
+  '''(^|/)package-lock\.json$''',
+  '''(^|/)go\.sum$''',
+  '''(^|/)go\.work\.sum$''',
+]
+regexes = [
+  '''(?i)(example|dummy|placeholder|test|fake|sample)[-_]?(secret|token|key|password)''',
+]

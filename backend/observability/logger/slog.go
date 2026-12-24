@@ -24,6 +24,7 @@ func NewSlogAdapter(handler slog.Handler) *SlogAdapter {
 }
 
 func toSlogAttrs(fields []Field) []slog.Attr {
+	fields = RedactFields(fields)
 	attrs := make([]slog.Attr, len(fields))
 	for i, f := range fields {
 		attrs[i] = slog.Any(f.Key, f.Value)
