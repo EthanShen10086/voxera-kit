@@ -18,10 +18,10 @@ type MinIO struct {
 	terminate func(context.Context) error
 }
 
-// StartMinIO launches minio/minio and creates the target bucket.
+// StartMinIO launches a MinIO-compatible server (pgsty/silo; minio/minio was removed from Docker Hub) and creates the target bucket.
 func StartMinIO(ctx context.Context, bucket string) (*MinIO, error) {
 	bucket = sanitizeBucketName(bucket)
-	c, err := tcminio.Run(ctx, "minio/minio:RELEASE.2024-01-16T16-07-38Z",
+	c, err := tcminio.Run(ctx, "pgsty/silo:RELEASE.2026-12-16T00-00-00Z",
 		tcminio.WithUsername("minioadmin"),
 		tcminio.WithPassword("minioadmin"),
 	)

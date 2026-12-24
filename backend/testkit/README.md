@@ -21,7 +21,7 @@ Wave T 集成测试基建：testcontainers 封装 + 数据平面 contract smoke 
 | `StartRedis` | redis:7-alpine | cache/redis 契约 |
 | `StartNATS` | nats:2.10-alpine | mq/nats 契约 |
 | `StartPostgres` | postgres:16-alpine | database/postgres 契约 |
-| `StartMinIO` | minio/minio | storage/minio + s3 兼容契约 |
+| `StartMinIO` | pgsty/silo (MinIO-compatible) | storage/minio + s3 兼容契约 |
 
 ## 运行
 
