@@ -1,4 +1,4 @@
-import type { IRemoteModule } from "./contract.js";
+import type { IRemoteModule } from "./contract";
 
 /**
  * Validate that a value satisfies the minimal `IRemoteModule` contract.

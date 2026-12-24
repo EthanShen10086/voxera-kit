@@ -1,5 +1,5 @@
-import { LogLevel } from "./types.js";
-import type { Breadcrumb, IErrorTracker } from "./types.js";
+import { LogLevel } from "./types";
+import type { Breadcrumb, IErrorTracker } from "./types";
 
 const MAX_BREADCRUMBS = 100;
 

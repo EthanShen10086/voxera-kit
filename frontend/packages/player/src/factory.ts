@@ -1,4 +1,4 @@
-import type { IPlayerAdapter, PlayerOptions, PlayerType } from "./types.js";
+import type { IPlayerAdapter, PlayerOptions, PlayerType } from "./types";
 
 /**
  * Factory for creating player adapter instances by type.
@@ -11,15 +11,15 @@ export class PlayerFactory {
   ): Promise<IPlayerAdapter> {
     switch (type) {
       case "xgplayer": {
-        const { XGPlayerAdapter } = await import("./adapters/xgplayer.js");
+        const { XGPlayerAdapter } = await import("./adapters/xgplayer");
         return new XGPlayerAdapter();
       }
       case "videojs": {
-        const { VideoJSAdapter } = await import("./adapters/videojs.js");
+        const { VideoJSAdapter } = await import("./adapters/videojs");
         return new VideoJSAdapter();
       }
       case "hlsjs": {
-        const { HLSJSAdapter } = await import("./adapters/hlsjs.js");
+        const { HLSJSAdapter } = await import("./adapters/hlsjs");
         return new HLSJSAdapter();
       }
       default:

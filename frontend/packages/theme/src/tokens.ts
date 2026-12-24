@@ -1,4 +1,4 @@
-import type { ThemeTokens } from "./types.js";
+import type { ThemeTokens } from "./types";
 
 /** Default design tokens – a professional, neutral palette suitable as a starting point. */
 export const defaultTokens: ThemeTokens = {

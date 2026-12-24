@@ -1,4 +1,4 @@
-import type { IThemeEngine, ThemeChangeCallback, ThemePreset } from "./types.js";
+import type { IThemeEngine, ThemeChangeCallback, ThemePreset } from "./types";
 
 /**
  * Framework-agnostic theme engine that converts design tokens to CSS custom

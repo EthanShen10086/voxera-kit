@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { createVitestConfig, defaultCoverageThresholds, mergeVitestConfig } from "./setupVitest.js";
+import { createVitestConfig, defaultCoverageThresholds, mergeVitestConfig } from "./setupVitest";
 
 describe("setupVitest", () => {
   it("applies default coverage thresholds", () => {

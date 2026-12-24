@@ -1,4 +1,4 @@
-import type { ISEOManager, MetaTag, PageSEO } from "./types.js";
+import type { ISEOManager, MetaTag, PageSEO } from "./types";
 
 export class SEOManager implements ISEOManager {
   private page: PageSEO = { title: "" };

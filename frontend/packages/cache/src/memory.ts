@@ -1,4 +1,4 @@
-import type { CacheConfig, CacheEntry, ICache } from "./types.js";
+import type { CacheConfig, CacheEntry, ICache } from "./types";
 
 export class MemoryCache implements ICache {
   private readonly store = new Map<string, CacheEntry<unknown>>();

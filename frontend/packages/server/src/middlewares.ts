@@ -1,4 +1,4 @@
-import type { CorsConfig, Middleware } from './types.js';
+import type { CorsConfig, Middleware } from './types';
 import { randomUUID } from 'node:crypto';
 
 export function cors(config?: CorsConfig): Middleware {

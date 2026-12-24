@@ -1,5 +1,5 @@
 import { faker } from "@faker-js/faker";
-import type { FakerPort } from "./port.js";
+import type { FakerPort } from "./port";
 
 /** @faker-js/faker adapter (rich locale data). */
 export function createFakerJSAdapter(seed?: number): FakerPort {

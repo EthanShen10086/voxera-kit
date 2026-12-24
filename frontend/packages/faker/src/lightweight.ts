@@ -1,4 +1,4 @@
-import type { FakerPort } from "./port.js";
+import type { FakerPort } from "./port";
 
 /** Deterministic PRNG (mulberry32). */
 function mulberry32(seed: number): () => number {

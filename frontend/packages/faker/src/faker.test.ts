@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { createFaker } from "./factory.js";
-import { createLightweightFaker } from "./lightweight.js";
+import { createFaker } from "./factory";
+import { createLightweightFaker } from "./lightweight";
 
 describe("createFaker", () => {
   it("lightweight is deterministic with seed", () => {

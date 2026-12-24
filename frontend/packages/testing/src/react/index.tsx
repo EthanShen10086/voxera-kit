@@ -10,4 +10,4 @@ export {
   useTestI18n,
   useTestTheme,
   type TestProviderOptions,
-} from "./renderWithProviders.js";
+} from "./renderWithProviders";

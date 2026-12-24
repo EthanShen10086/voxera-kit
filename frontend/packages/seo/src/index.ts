@@ -7,7 +7,7 @@ export type {
   ISEOManager,
   SitemapEntry,
   ISitemapGenerator,
-} from "./types.js";
+} from "./types";
 
-export { SEOManager } from "./manager.js";
-export { SitemapGenerator } from "./sitemap.js";
+export { SEOManager } from "./manager";
+export { SitemapGenerator } from "./sitemap";

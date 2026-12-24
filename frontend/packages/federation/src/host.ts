@@ -1,4 +1,4 @@
-import type { IRemoteModule, RemoteModuleConfig } from "./contract.js";
+import type { IRemoteModule, RemoteModuleConfig } from "./contract";
 
 declare const __webpack_init_sharing__: (scope: string) => Promise<void>;
 declare const __webpack_share_scopes__: Record<string, unknown>;

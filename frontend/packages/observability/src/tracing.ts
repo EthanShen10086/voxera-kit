@@ -1,4 +1,4 @@
-import type { SpanContext, TracingConfig } from "./types.js";
+import type { SpanContext, TracingConfig } from "./types";
 
 function generateId(length: number): string {
   const chars = "0123456789abcdef";

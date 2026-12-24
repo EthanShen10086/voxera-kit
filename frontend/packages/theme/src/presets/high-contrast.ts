@@ -1,5 +1,5 @@
-import type { ThemePreset } from "../types.js";
-import { defaultTokens } from "../tokens.js";
+import type { ThemePreset } from "../types";
+import { defaultTokens } from "../tokens";
 
 /** High-contrast preset optimised for accessibility (WCAG AAA targets). */
 export const highContrastPreset: ThemePreset = {

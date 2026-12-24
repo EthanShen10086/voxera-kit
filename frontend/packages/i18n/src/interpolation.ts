@@ -1,4 +1,4 @@
-import type { InterpolationParams } from "./types.js";
+import type { InterpolationParams } from "./types";
 
 /**
  * Resolve a dot-notation path against a flat params object.

@@ -1,5 +1,5 @@
-import { PlayerEvent } from "../events.js";
-import type { IPlayerAdapter, PlayerEventHandler, PlayerOptions } from "../types.js";
+import { PlayerEvent } from "../events";
+import type { IPlayerAdapter, PlayerEventHandler, PlayerOptions } from "../types";
 
 // TODO: import Hls from 'hls.js' once the dependency is added
 

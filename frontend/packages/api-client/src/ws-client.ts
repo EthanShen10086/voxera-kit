@@ -1,5 +1,5 @@
-import { ConnectionStatus } from "./types.js";
-import type { IWebSocketClient, WebSocketMessage } from "./types.js";
+import { ConnectionStatus } from "./types";
+import type { IWebSocketClient, WebSocketMessage } from "./types";
 
 export interface WebSocketClientOptions {
   reconnect?: boolean;

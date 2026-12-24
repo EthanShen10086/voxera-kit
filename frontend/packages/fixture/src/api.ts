@@ -1,4 +1,4 @@
-import type { ApiErrorResponse, ApiListResponse } from "./types.js";
+import type { ApiErrorResponse, ApiListResponse } from "./types";
 
 let apiSeq = 0;
 

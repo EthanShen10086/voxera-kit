@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { HttpClientError } from "./http-client.js";
+import { HttpClientError } from "./http-client";
 
 describe("HttpClientError", () => {
   it("captures status and message", () => {

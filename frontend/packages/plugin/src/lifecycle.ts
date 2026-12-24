@@ -1,4 +1,4 @@
-import type { IPlugin, PluginContext, PluginState } from "./types.js";
+import type { IPlugin, PluginContext, PluginState } from "./types";
 
 /** Enum representation of plugin lifecycle phases. */
 export enum PluginLifecycle {

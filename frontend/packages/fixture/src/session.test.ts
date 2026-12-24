@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { createSession, resetSessionFixtures } from "./session.js";
+import { createSession, resetSessionFixtures } from "./session";
 
 describe("createSession", () => {
   it("returns deterministic sessions after reset", () => {

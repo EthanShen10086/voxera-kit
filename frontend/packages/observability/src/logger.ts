@@ -1,6 +1,6 @@
-import { LogLevel } from "./types.js";
-import type { ILogger, LogEntry } from "./types.js";
-import type { TracingClient } from "./tracing.js";
+import { LogLevel } from "./types";
+import type { ILogger, LogEntry } from "./types";
+import type { TracingClient } from "./tracing";
 
 export interface FrontendLoggerOptions {
   level?: LogLevel;

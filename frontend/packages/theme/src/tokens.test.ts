@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { lightPreset } from "./presets/light.js";
-import { defaultTokens } from "./tokens.js";
+import { lightPreset } from "./presets/light";
+import { defaultTokens } from "./tokens";
 
 describe("theme tokens", () => {
   it("defines a primary color scale", () => {

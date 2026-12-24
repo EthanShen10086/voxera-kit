@@ -1,6 +1,6 @@
-import type { CreateFakerOptions, FakerPort } from "./port.js";
-import { createFakerJSAdapter } from "./fakerjs.js";
-import { createLightweightFaker } from "./lightweight.js";
+import type { CreateFakerOptions, FakerPort } from "./port";
+import { createFakerJSAdapter } from "./fakerjs";
+import { createLightweightFaker } from "./lightweight";
 
 /** Creates a pluggable faker; defaults to fakerjs, falls back to lightweight. */
 export function createFaker(options: CreateFakerOptions = {}): FakerPort {

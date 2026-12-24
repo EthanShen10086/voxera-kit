@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { PluginLifecycle, validateTransition } from "./lifecycle.js";
+import { PluginLifecycle, validateTransition } from "./lifecycle";
 
 describe("plugin lifecycle", () => {
   it("allows registered to initialized", () => {

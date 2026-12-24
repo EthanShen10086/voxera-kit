@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { createUser, resetUserFixtures } from "./user.js";
+import { createUser, resetUserFixtures } from "./user";
 
 describe("createUser", () => {
   it("returns deterministic users after reset", () => {

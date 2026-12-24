@@ -5,7 +5,7 @@ import type {
   Response,
   ResponseInterceptor,
   RetryConfig,
-} from "./types.js";
+} from "./types";
 
 export class HttpClientError extends Error {
   constructor(
