@@ -3,7 +3,8 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+      open-pull-requests-limit: 3
     groups:
       github-actions:
         patterns:
@@ -59,7 +60,8 @@ updates:
       - /backend/task
       - /backend/translation
     schedule:
-      interval: weekly
+      interval: monthly
+      open-pull-requests-limit: 3
     groups:
       go-backend:
         patterns:
@@ -68,7 +70,8 @@ updates:
   - package-ecosystem: npm
     directory: /frontend
     schedule:
-      interval: weekly
+      interval: monthly
+      open-pull-requests-limit: 3
     groups:
       frontend:
         patterns:
@@ -82,7 +85,8 @@ updates:
   - package-ecosystem: npm
     directory: /templates/e2e-playwright
     schedule:
-      interval: weekly
+      interval: monthly
+      open-pull-requests-limit: 3
     groups:
       e2e-playwright:
         patterns:
