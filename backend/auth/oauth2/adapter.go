@@ -1,47 +1,46 @@
-// Package oauth2 provides an OAuth 2.0-based implementation of [auth.Authenticator].
-//
-// This adapter handles the OAuth 2.0 authorization code and client credentials
-// flows, delegating token validation to the authorization server's introspection endpoint.
+// Package oauth2 provides an implementation of [auth.Authenticator].
 package oauth2
 
 import (
 	"context"
+	"errors"
 
 	"github.com/EthanShen10086/voxera-kit/auth"
 )
 
-// Adapter implements [auth.Authenticator] via OAuth 2.0 token introspection.
+// ErrNotImplemented is returned by every method of this stub adapter. The
+// adapter fails closed so that callers can never mistake an unimplemented
+// verification for a successful authentication.
+var ErrNotImplemented = errors.New("oauth2: adapter not implemented")
+
+// Adapter implements [auth.Authenticator]. It is a stub: every method fails closed.
 type Adapter struct {
 	cfg auth.Config
 }
 
-// New creates an OAuth 2.0 [Adapter] with the supplied configuration.
+// New creates an [Adapter] with the supplied configuration.
 func New(cfg auth.Config) *Adapter {
 	return &Adapter{cfg: cfg}
 }
 
-// Authenticate introspects a token at the authorization server.
+// Authenticate always fails closed until the adapter is implemented.
 func (a *Adapter) Authenticate(ctx context.Context, token string) (*auth.Claims, error) {
-	// TODO: introspect token at authorization server
-	return nil, nil
+	return nil, ErrNotImplemented
 }
 
-// GenerateToken exchanges credentials for a token via the OAuth 2.0 flow.
+// GenerateToken always fails closed until the adapter is implemented.
 func (a *Adapter) GenerateToken(ctx context.Context, claims *auth.Claims) (*auth.TokenPair, error) {
-	// TODO: exchange credentials for token via OAuth 2.0 flow
-	return nil, nil
+	return nil, ErrNotImplemented
 }
 
-// RefreshToken uses the refresh_token grant to obtain new tokens.
+// RefreshToken always fails closed until the adapter is implemented.
 func (a *Adapter) RefreshToken(ctx context.Context, refreshToken string) (*auth.TokenPair, error) {
-	// TODO: use refresh_token grant to obtain new tokens
-	return nil, nil
+	return nil, ErrNotImplemented
 }
 
-// RevokeToken calls the revocation endpoint.
+// RevokeToken always fails closed until the adapter is implemented.
 func (a *Adapter) RevokeToken(ctx context.Context, token string) error {
-	// TODO: call revocation endpoint
-	return nil
+	return ErrNotImplemented
 }
 
 var _ auth.Authenticator = (*Adapter)(nil)

@@ -9,6 +9,9 @@ on:
         type: string
         required: true
 
+permissions:
+  contents: read
+
 jobs:
   ts-ci:
     runs-on: ubuntu-latest

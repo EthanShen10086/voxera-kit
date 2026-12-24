@@ -4,13 +4,16 @@ on:
     inputs:
       go-version:
         type: string
-        default: "1.22"
+        default: "1.26.12"
       working-directory:
         type: string
         required: true
       golangci-config:
         type: string
         default: ""
+
+permissions:
+  contents: read
 
 jobs:
   go-ci:
@@ -25,7 +28,7 @@ jobs:
         if: inputs.golangci-config != ''
         uses: golangci/golangci-lint-action@v6
         with:
-          version: latest
+          version: v1.64.8
           working-directory: ${{ inputs.working-directory }}
           args: --config=${{ inputs.golangci-config }} --timeout=5m
       - name: Go Vet

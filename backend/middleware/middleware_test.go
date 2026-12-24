@@ -276,3 +276,23 @@ func TestPIIRedactMiddleware(t *testing.T) {
 		t.Fatalf("body not redacted: %q", rec.Body.String())
 	}
 }
+
+func TestHealthCheckProbeAliases(t *testing.T) {
+	h := Chain(http.NotFoundHandler(), HealthCheck(map[string]HealthChecker{
+		"db": stubChecker{},
+	}))
+	for _, p := range []string{"/health", "/healthz"} {
+		rec := httptest.NewRecorder()
+		h.ServeHTTP(rec, httptest.NewRequest(http.MethodGet, p, nil))
+		if rec.Code != http.StatusOK {
+			t.Fatalf("%s status = %d", p, rec.Code)
+		}
+	}
+	for _, p := range []string{"/ready", "/readyz"} {
+		rec := httptest.NewRecorder()
+		h.ServeHTTP(rec, httptest.NewRequest(http.MethodGet, p, nil))
+		if rec.Code != http.StatusOK {
+			t.Fatalf("%s status = %d", p, rec.Code)
+		}
+	}
+}

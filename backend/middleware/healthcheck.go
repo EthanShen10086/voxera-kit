@@ -20,8 +20,8 @@ type healthResponse struct {
 
 // HealthCheck returns a [Func] that intercepts liveness and readiness probes.
 //
-//   - GET /health always returns 200 with {"status":"ok"} (liveness).
-//   - GET /ready runs every registered [HealthChecker]; if all pass it returns
+//   - GET /health (alias GET /healthz) always returns 200 with {"status":"ok"} (liveness).
+//   - GET /ready (alias GET /readyz) runs every registered [HealthChecker]; if all pass it returns
 //     200 with {"status":"ok","checks":{…}}, otherwise 503 with
 //     {"status":"degraded","checks":{…}}.
 //
@@ -30,9 +30,9 @@ func HealthCheck(checks map[string]HealthChecker) Func {
 	return func(next http.Handler) http.Handler {
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 			switch {
-			case r.Method == http.MethodGet && r.URL.Path == "/health":
+			case r.Method == http.MethodGet && (r.URL.Path == "/health" || r.URL.Path == "/healthz"):
 				writeLiveness(w)
-			case r.Method == http.MethodGet && r.URL.Path == "/ready":
+			case r.Method == http.MethodGet && (r.URL.Path == "/ready" || r.URL.Path == "/readyz"):
 				writeReadiness(w, r.Context(), checks)
 			default:
 				next.ServeHTTP(w, r)

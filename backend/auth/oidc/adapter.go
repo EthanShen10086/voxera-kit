@@ -1,48 +1,46 @@
-// Package oidc provides an OpenID Connect implementation of [auth.Authenticator].
-//
-// This adapter extends OAuth 2.0 with ID token verification and
-// UserInfo endpoint integration for identity-aware authentication.
+// Package oidc provides an implementation of [auth.Authenticator].
 package oidc
 
 import (
 	"context"
+	"errors"
 
 	"github.com/EthanShen10086/voxera-kit/auth"
 )
 
-// Adapter implements [auth.Authenticator] using OpenID Connect discovery and
-// ID token validation.
+// ErrNotImplemented is returned by every method of this stub adapter. The
+// adapter fails closed so that callers can never mistake an unimplemented
+// verification for a successful authentication.
+var ErrNotImplemented = errors.New("oidc: adapter not implemented")
+
+// Adapter implements [auth.Authenticator]. It is a stub: every method fails closed.
 type Adapter struct {
 	cfg auth.Config
 }
 
-// New creates an OIDC [Adapter] with the supplied configuration.
+// New creates an [Adapter] with the supplied configuration.
 func New(cfg auth.Config) *Adapter {
 	return &Adapter{cfg: cfg}
 }
 
-// Authenticate validates an ID token using OIDC discovery and JWKS.
+// Authenticate always fails closed until the adapter is implemented.
 func (a *Adapter) Authenticate(ctx context.Context, token string) (*auth.Claims, error) {
-	// TODO: validate ID token using OIDC discovery and JWKS
-	return nil, nil
+	return nil, ErrNotImplemented
 }
 
-// GenerateToken initiates the OIDC authorization code flow.
+// GenerateToken always fails closed until the adapter is implemented.
 func (a *Adapter) GenerateToken(ctx context.Context, claims *auth.Claims) (*auth.TokenPair, error) {
-	// TODO: initiate OIDC authorization code flow
-	return nil, nil
+	return nil, ErrNotImplemented
 }
 
-// RefreshToken refreshes tokens via the OIDC token endpoint.
+// RefreshToken always fails closed until the adapter is implemented.
 func (a *Adapter) RefreshToken(ctx context.Context, refreshToken string) (*auth.TokenPair, error) {
-	// TODO: refresh tokens via OIDC token endpoint
-	return nil, nil
+	return nil, ErrNotImplemented
 }
 
-// RevokeToken revokes a token at the OIDC provider.
+// RevokeToken always fails closed until the adapter is implemented.
 func (a *Adapter) RevokeToken(ctx context.Context, token string) error {
-	// TODO: revoke token at OIDC provider
-	return nil
+	return ErrNotImplemented
 }
 
 var _ auth.Authenticator = (*Adapter)(nil)
