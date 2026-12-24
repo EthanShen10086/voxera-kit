@@ -3,13 +3,13 @@ export {
   type IProvider,
   type IContainer,
   Lifecycle,
-} from "./interfaces.js";
+} from "./interfaces";
 
-export { Container } from "./container.js";
+export { Container } from "./container";
 
 export {
   Injectable,
   Inject,
   isInjectable,
   getInjectionMetadata,
-} from "./decorators.js";
+} from "./decorators";

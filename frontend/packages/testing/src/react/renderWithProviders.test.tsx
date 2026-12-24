@@ -3,8 +3,8 @@ import { describe, expect, it } from "vitest";
 
 import { screen } from "@testing-library/react";
 
-import { useTestI18n, useTestTheme } from "./contexts.js";
-import { renderWithProviders } from "./renderWithProviders.js";
+import { useTestI18n, useTestTheme } from "./contexts";
+import { renderWithProviders } from "./renderWithProviders";
 
 function Probe() {
   const theme = useTestTheme();

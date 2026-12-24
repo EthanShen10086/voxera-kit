@@ -1,6 +1,6 @@
-import { resetApiFixtures } from "./api.js";
-import { resetSessionFixtures } from "./session.js";
-import { resetUserFixtures } from "./user.js";
+import { resetApiFixtures } from "./api";
+import { resetSessionFixtures } from "./session";
+import { resetUserFixtures } from "./user";
 
 /** Resets all fixture counters. */
 export function resetFixtures(): void {

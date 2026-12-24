@@ -3,8 +3,8 @@ import type {
   InterpolationParams,
   Locale,
   TranslationMap,
-} from "./types.js";
-import { interpolate } from "./interpolation.js";
+} from "./types";
+import { interpolate } from "./interpolation";
 
 /**
  * Deep-merge `source` into `target`, mutating `target` in place.

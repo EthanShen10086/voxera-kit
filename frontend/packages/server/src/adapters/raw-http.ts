@@ -8,7 +8,7 @@ import type {
   RouteHandler,
   ServerRequest,
   ServerResponse,
-} from '../types.js';
+} from '../types';
 
 interface Route {
   method: HttpMethod;

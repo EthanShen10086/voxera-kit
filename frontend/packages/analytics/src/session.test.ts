@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { SessionManager } from "./session.js";
+import { SessionManager } from "./session";
 
 describe("SessionManager", () => {
   it("returns a stable session id within timeout", () => {

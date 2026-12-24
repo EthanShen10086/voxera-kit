@@ -2,7 +2,7 @@ import { cleanup, render, type RenderOptions, type RenderResult } from "@testing
 import type { ReactElement } from "react";
 import { afterEach } from "vitest";
 
-import { TestProviders, type TestProviderOptions } from "./providers.js";
+import { TestProviders, type TestProviderOptions } from "./providers";
 
 /** Registers RTL cleanup after each Vitest test. Import from a Vitest setup file. */
 export function registerReactTestingCleanup(): void {
@@ -32,5 +32,5 @@ export {
   useTestContainer,
   useTestI18n,
   useTestTheme,
-} from "./contexts.js";
-export { TestProviders, createDefaultTestProviders, type TestProviderOptions } from "./providers.js";
+} from "./contexts";
+export { TestProviders, createDefaultTestProviders, type TestProviderOptions } from "./providers";

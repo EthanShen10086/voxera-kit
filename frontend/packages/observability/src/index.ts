@@ -1,6 +1,6 @@
 export {
   LogLevel,
-} from "./types.js";
+} from "./types";
 
 export type {
   LogEntry,
@@ -11,25 +11,25 @@ export type {
   IErrorTracker,
   TracingConfig,
   SpanContext,
-} from "./types.js";
+} from "./types";
 
-export { FrontendLogger } from "./logger.js";
-export type { FrontendLoggerOptions } from "./logger.js";
+export { FrontendLogger } from "./logger";
+export type { FrontendLoggerOptions } from "./logger";
 
-export { PerformanceMonitor } from "./performance.js";
-export type { ObserveConfig, SlowResource, LongTaskEntry } from "./performance.js";
+export { PerformanceMonitor } from "./performance";
+export type { ObserveConfig, SlowResource, LongTaskEntry } from "./performance";
 
-export { TracingClient } from "./tracing.js";
-export type { ExportConfig } from "./tracing.js";
+export { TracingClient } from "./tracing";
+export type { ExportConfig } from "./tracing";
 
-export { ErrorTracker } from "./error.js";
+export { ErrorTracker } from "./error";
 export type {
   ErrorTrackerOptions,
   CapturedEntry,
   ReportConfig,
   ErrorEvent,
   UserContext,
-} from "./error.js";
+} from "./error";
 
-export { AuditClient } from "./audit.js";
-export type { AuditAction, AuditClientConfig } from "./audit.js";
+export { AuditClient } from "./audit";
+export type { AuditAction, AuditClientConfig } from "./audit";

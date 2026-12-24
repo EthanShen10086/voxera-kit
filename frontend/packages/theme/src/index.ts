@@ -6,11 +6,11 @@ export type {
   ThemePreset,
   ThemeChangeCallback,
   IThemeEngine,
-} from "./types.js";
+} from "./types";
 
-export { defaultTokens } from "./tokens.js";
-export { ThemeEngine } from "./engine.js";
+export { defaultTokens } from "./tokens";
+export { ThemeEngine } from "./engine";
 
-export { lightPreset } from "./presets/light.js";
-export { darkPreset } from "./presets/dark.js";
-export { highContrastPreset } from "./presets/high-contrast.js";
+export { lightPreset } from "./presets/light";
+export { darkPreset } from "./presets/dark";
+export { highContrastPreset } from "./presets/high-contrast";

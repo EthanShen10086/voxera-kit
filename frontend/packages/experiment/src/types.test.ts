@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import type { ExperimentVariant } from "./types.js";
+import type { ExperimentVariant } from "./types";
 
 describe("experiment types", () => {
   it("accepts variant metadata", () => {

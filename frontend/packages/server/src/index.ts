@@ -10,7 +10,7 @@ export type {
   ServerConfig,
   CorsConfig,
   IServerFactory,
-} from './types.js';
+} from './types';
 
 export {
   cors,
@@ -20,9 +20,9 @@ export {
   helmet,
   compress,
   rateLimitMiddleware,
-} from './middlewares.js';
+} from './middlewares';
 
-export { RawHttpServer } from './adapters/raw-http.js';
-export { KoaServer } from './adapters/koa.js';
-export { ExpressServer } from './adapters/express.js';
-export { FastifyServer } from './adapters/fastify.js';
+export { RawHttpServer } from './adapters/raw-http';
+export { KoaServer } from './adapters/koa';
+export { ExpressServer } from './adapters/express';
+export { FastifyServer } from './adapters/fastify';

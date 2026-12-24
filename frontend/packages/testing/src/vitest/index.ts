@@ -3,4 +3,4 @@ export {
   defaultCoverageThresholds,
   mergeVitestConfig,
   setupVitest,
-} from "./setupVitest.js";
+} from "./setupVitest";

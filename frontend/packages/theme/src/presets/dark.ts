@@ -1,5 +1,5 @@
-import type { ThemePreset } from "../types.js";
-import { defaultTokens } from "../tokens.js";
+import type { ThemePreset } from "../types";
+import { defaultTokens } from "../tokens";
 
 /** Dark theme preset with inverted luminance and softened accent colours. */
 export const darkPreset: ThemePreset = {

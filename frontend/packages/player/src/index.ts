@@ -3,12 +3,12 @@ export type {
   PlayerEventHandler,
   PlayerOptions,
   IPlayerAdapter,
-} from "./types.js";
+} from "./types";
 
-export { PlayerEvent } from "./events.js";
+export { PlayerEvent } from "./events";
 
-export { XGPlayerAdapter } from "./adapters/xgplayer.js";
-export { VideoJSAdapter } from "./adapters/videojs.js";
-export { HLSJSAdapter } from "./adapters/hlsjs.js";
+export { XGPlayerAdapter } from "./adapters/xgplayer";
+export { VideoJSAdapter } from "./adapters/videojs";
+export { HLSJSAdapter } from "./adapters/hlsjs";
 
-export { PlayerFactory } from "./factory.js";
+export { PlayerFactory } from "./factory";

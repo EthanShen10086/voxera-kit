@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { PlayerEvent } from "./events.js";
+import { PlayerEvent } from "./events";
 
 describe("PlayerEvent", () => {
   it("includes play and pause events", () => {

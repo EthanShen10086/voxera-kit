@@ -3,12 +3,12 @@ export type {
   IPlugin,
   PluginState,
   PluginInfo,
-} from "./types.js";
+} from "./types";
 
 export {
   PluginLifecycle,
   validateTransition,
   executeLifecycleHook,
-} from "./lifecycle.js";
+} from "./lifecycle";
 
-export { PluginManager } from "./plugin-manager.js";
+export { PluginManager } from "./plugin-manager";

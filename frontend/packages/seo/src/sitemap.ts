@@ -1,4 +1,4 @@
-import type { ISitemapGenerator, SitemapEntry } from "./types.js";
+import type { ISitemapGenerator, SitemapEntry } from "./types";
 
 export class SitemapGenerator implements ISitemapGenerator {
   private readonly entries: SitemapEntry[] = [];

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { interpolate } from "./interpolation.js";
+import { interpolate } from "./interpolation";
 
 describe("interpolate", () => {
   it("replaces placeholders with params", () => {

@@ -5,8 +5,8 @@ import {
   createApiListResponse,
   createApiSuccess,
   resetApiFixtures,
-} from "./api.js";
-import { createUser } from "./user.js";
+} from "./api";
+import { createUser } from "./user";
 
 describe("api fixtures", () => {
   it("builds list and success payloads", () => {

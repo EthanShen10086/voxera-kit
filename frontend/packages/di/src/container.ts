@@ -1,6 +1,6 @@
-import type { IContainer, ServiceIdentifier } from "./interfaces.js";
-import { Lifecycle } from "./interfaces.js";
-import { isInjectable, getInjectionMetadata } from "./decorators.js";
+import type { IContainer, ServiceIdentifier } from "./interfaces";
+import { Lifecycle } from "./interfaces";
+import { isInjectable, getInjectionMetadata } from "./decorators";
 
 interface Registration {
   factory: () => unknown;

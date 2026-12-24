@@ -1,4 +1,4 @@
-import type { IPerformanceMonitor, WebVitalsMetrics } from "./types.js";
+import type { IPerformanceMonitor, WebVitalsMetrics } from "./types";
 
 const isBrowser =
   typeof globalThis !== "undefined" &&

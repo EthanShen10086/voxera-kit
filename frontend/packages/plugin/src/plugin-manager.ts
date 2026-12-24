@@ -1,5 +1,5 @@
-import type { IPlugin, PluginContext, PluginInfo, PluginState } from "./types.js";
-import { executeLifecycleHook, validateTransition } from "./lifecycle.js";
+import type { IPlugin, PluginContext, PluginInfo, PluginState } from "./types";
+import { executeLifecycleHook, validateTransition } from "./lifecycle";
 
 type LifecycleEventHandler = (name: string, state: PluginState) => void;
 

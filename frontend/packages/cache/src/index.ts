@@ -3,6 +3,6 @@ export type {
   ICache,
   ICacheWithEvents,
   CacheConfig,
-} from "./types.js";
+} from "./types";
 
-export { MemoryCache } from "./memory.js";
+export { MemoryCache } from "./memory";

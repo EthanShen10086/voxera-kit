@@ -7,7 +7,7 @@ import {
   ContainerTestContext,
   I18nTestContext,
   ThemeTestContext,
-} from "./contexts.js";
+} from "./contexts";
 
 /** Options for kit test providers. */
 export interface TestProviderOptions {

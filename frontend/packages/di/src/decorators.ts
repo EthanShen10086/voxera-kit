@@ -1,4 +1,4 @@
-import type { ServiceIdentifier } from "./interfaces.js";
+import type { ServiceIdentifier } from "./interfaces";
 
 /**
  * Metadata key → set of classes marked as injectable.

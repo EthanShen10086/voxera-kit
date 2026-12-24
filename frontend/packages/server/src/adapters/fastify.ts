@@ -1,4 +1,4 @@
-import type { IHttpServer, Middleware, RouteHandler } from '../types.js';
+import type { IHttpServer, Middleware, RouteHandler } from '../types';
 
 const NOT_IMPLEMENTED = 'FastifyServer not yet implemented';
 

@@ -1,4 +1,4 @@
-import type { FixtureUser } from "./types.js";
+import type { FixtureUser } from "./types";
 
 let userSeq = 0;
 

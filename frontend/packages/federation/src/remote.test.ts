@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { createRemoteBootstrap, defineRemote } from "./remote.js";
+import { createRemoteBootstrap, defineRemote } from "./remote";
 
 describe("federation remote", () => {
   it("defineRemote validates mount/unmount contract", () => {

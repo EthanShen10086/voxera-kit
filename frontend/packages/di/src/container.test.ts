@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { Container } from "./container.js";
-import { Lifecycle } from "./interfaces.js";
+import { Container } from "./container";
+import { Lifecycle } from "./interfaces";
 
 describe("Container", () => {
   it("resolves singleton services once", () => {

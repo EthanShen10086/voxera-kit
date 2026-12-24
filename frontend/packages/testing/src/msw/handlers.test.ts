@@ -1,6 +1,6 @@
 import { afterAll, afterEach, beforeAll, describe, expect, it } from "vitest";
 
-import { API_BASE, createMockServer } from "./server.js";
+import { API_BASE, createMockServer } from "./server";
 
 const server = createMockServer();
 

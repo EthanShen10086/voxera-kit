@@ -1,4 +1,4 @@
-export type { CreateFakerOptions, FakerPort, FakerProvider } from "./port.js";
-export { createFaker } from "./factory.js";
-export { createLightweightFaker } from "./lightweight.js";
-export { createFakerJSAdapter } from "./fakerjs.js";
+export type { CreateFakerOptions, FakerPort, FakerProvider } from "./port";
+export { createFaker } from "./factory";
+export { createLightweightFaker } from "./lightweight";
+export { createFakerJSAdapter } from "./fakerjs";

@@ -3,15 +3,15 @@ export type {
   ApiListResponse,
   FixtureSession,
   FixtureUser,
-} from "./types.js";
+} from "./types";
 
-export { createUser, resetUserFixtures } from "./user.js";
-export { createSession, resetSessionFixtures } from "./session.js";
+export { createUser, resetUserFixtures } from "./user";
+export { createSession, resetSessionFixtures } from "./session";
 export {
   createApiError,
   createApiListResponse,
   createApiSuccess,
   resetApiFixtures,
-} from "./api.js";
-export { resetFixtures } from "./reset.js";
+} from "./api";
+export { resetFixtures } from "./reset";
 export { createFaker, type FakerPort } from "@voxera-kit/faker";

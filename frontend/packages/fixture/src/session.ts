@@ -1,4 +1,4 @@
-import type { FixtureSession } from "./types.js";
+import type { FixtureSession } from "./types";
 
 let sessionSeq = 0;
 

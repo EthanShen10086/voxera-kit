@@ -4,7 +4,7 @@ export type {
   InterpolationParams,
   PluralRule,
   II18nEngine,
-} from "./types.js";
+} from "./types";
 
-export { interpolate } from "./interpolation.js";
-export { I18nEngine } from "./engine.js";
+export { interpolate } from "./interpolation";
+export { I18nEngine } from "./engine";

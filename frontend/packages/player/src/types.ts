@@ -1,4 +1,4 @@
-import type { PlayerEvent } from "./events.js";
+import type { PlayerEvent } from "./events";
 
 /** Supported player engine types. */
 export type PlayerType = "xgplayer" | "videojs" | "hlsjs";
