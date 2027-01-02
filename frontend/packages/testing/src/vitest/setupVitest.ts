@@ -1,4 +1,6 @@
-import type { UserConfig } from "vitest/config";
+// Vitest 4+ no longer re-exports Vite's `UserConfig` under that name; it is exported as `ViteUserConfig`
+// (still augmented with the `test` option by vitest/config).
+import type { ViteUserConfig as UserConfig } from "vitest/config";
 
 /** Default coverage thresholds aligned with kit quality goals. */
 export const defaultCoverageThresholds = {
